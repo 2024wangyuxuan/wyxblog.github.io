@@ -15,9 +15,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      REPO_URL: "2024wangyuxuan/2024wangyuxuan.github.io"  # 远程仓库的 URL
+      REPO_URL: "2024wangyuxuan/wyxblog.github.io"  # 远程仓库的 URL
       BUILD_PATH: ".vitepress/dist"  # 构建输出路径
-      CUSTOM_DOMAIN: "2024wangyuxuan.github.io"  # 自定义域名
+      CUSTOM_DOMAIN: "wyxblog.github.io"  # 自定义域名
 
     steps:
       - name: Set up Node.js
